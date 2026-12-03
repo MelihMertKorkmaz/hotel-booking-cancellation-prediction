@@ -1,26 +1,38 @@
 """Shared figure style, so every chart in the notebooks and the report looks the same.
 
-Colors come from a palette checked for color-vision deficiency (colorblind safety)
-on a white page:
-  - BLUE   = "Not canceled", and the default color for any single-series chart
-  - ORANGE = "Canceled"
-  - AQUA   = third series (only used with direct labels, since it is light on white)
+The project's own palette: deep teal, brick, violet-plum and ochre. It was designed in
+OKLCH and checked with a palette validator on a white page: every color sits in the
+readable lightness band with enough chroma, reaches 3:1 contrast against white, and every
+pair (not just neighbors) stays distinguishable under protanopia and deuteranopia.
+  - TEAL  = "Not canceled", and the default color for any single-series chart
+  - BRICK = "Canceled"
+  - PLUM, OCHRE = third and fourth series
   - MODEL_COLORS = one fixed color per algorithm, used in every model-comparison chart
+  - SEQ_CMAP ("hotel_teal") = one-hue teal ramp, light to dark, for heatmaps such as
+    confusion matrices; TEAL_LIGHT / TEAL_DARK are its light and dark steps
 """
 from pathlib import Path
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from cycler import cycler
+from matplotlib.colors import LinearSegmentedColormap
 
-BLUE = "#2a78d6"
-ORANGE = "#eb6834"
-AQUA = "#1baf7a"
-YELLOW = "#eda100"     # light on white: only used with direct labels
+TEAL = "#169a92"       # OKLCH L 0.62, C 0.104, h 188
+BRICK = "#c04637"      # OKLCH L 0.56, C 0.16,  h 30
+PLUM = "#614092"       # OKLCH L 0.45, C 0.13,  h 300
+OCHRE = "#be8b0f"      # OKLCH L 0.67, C 0.135, h 82
 
-# Each algorithm keeps one color in every figure (palette order, checked for colorblind safety)
+# One-hue teal ramp (OKLCH h 190, L 0.97 -> 0.42, chroma rising with depth), light to dark
+TEAL_RAMP = ["#ebf8f7", "#c5e6e3", "#98d1cc", "#5ab7b1", "#279993", "#1a7873", "#125855"]
+TEAL_LIGHT, TEAL_DARK = TEAL_RAMP[2], TEAL_RAMP[-1]
+SEQ_CMAP = LinearSegmentedColormap.from_list("hotel_teal", TEAL_RAMP)
+mpl.colormaps.register(SEQ_CMAP, force=True)          # usable as cmap="hotel_teal"
+
+# Each algorithm keeps one color in every figure. The two finalists (Random Forest and
+# Logistic Regression) get the two strongest, most different hues.
 MODEL_ORDER = ["Naive Bayes", "Decision Tree", "Logistic Regression", "Random Forest"]
-MODEL_COLORS = dict(zip(MODEL_ORDER, [BLUE, ORANGE, AQUA, YELLOW]))
+MODEL_COLORS = dict(zip(MODEL_ORDER, [OCHRE, PLUM, TEAL, BRICK]))
 
 INK = "#0b0b0b"        # titles
 INK_2 = "#52514e"      # labels, annotations
@@ -28,8 +40,18 @@ MUTED = "#898781"      # tick labels, reference lines
 GRID = "#e1e0d9"       # hairline gridlines
 AXIS = "#c3c2b7"       # baseline / axis lines
 
-CLASS_COLORS = {0: BLUE, 1: ORANGE}
+CLASS_COLORS = {0: TEAL, 1: BRICK}
 CLASS_LABELS = {0: "Not canceled", 1: "Canceled"}
+
+
+def text_on(fill) -> str:
+    """White or dark ink, whichever has the higher WCAG contrast against the fill color."""
+    def lum(rgb):
+        lin = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb[:3]]
+        return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+    f = lum(mpl.colors.to_rgb(fill))
+    ratio = lambda a, b: (max(a, b) + 0.05) / (min(a, b) + 0.05)
+    return "white" if ratio(1.0, f) >= ratio(lum(mpl.colors.to_rgb(INK)), f) else INK
 
 
 def apply_style() -> None:
@@ -55,7 +77,7 @@ def apply_style() -> None:
         "axes.spines.right": False,
         "axes.grid": True,
         "axes.axisbelow": True,
-        "axes.prop_cycle": cycler(color=[BLUE, ORANGE, AQUA]),
+        "axes.prop_cycle": cycler(color=[TEAL, BRICK, PLUM, OCHRE]),
         "grid.color": GRID,
         "grid.linewidth": 0.6,
         "grid.linestyle": "-",
