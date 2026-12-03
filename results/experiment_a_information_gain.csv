@@ -1,0 +1,8 @@
+column,Information Gain (bits),kind,share of total uncertainty
+agent,0.0588250569016211,legitimate (best two),0.06930137047124081
+lead_time,0.04929074201355843,legitimate (best two),0.05806906364403077
+country,0.02366204058052579,leak suspect,0.027876077419167984
+booking_changes,0.013871480002452752,leak suspect,0.01634188941358924
+required_car_parking_spaces,0.04072751156008503,leak suspect,0.04798078430620972
+assigned_room_type,0.006577293637305415,leak suspect,0.007748661659934174
+reservation_status,0.8488296335500717,direct leak (the outcome itself),1.0

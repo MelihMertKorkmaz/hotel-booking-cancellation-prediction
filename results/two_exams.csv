@@ -1,0 +1,25 @@
+model,metric,exam,value,low,high
+Naive Bayes,ROC-AUC,1: random split,0.7602603057559254,0.752,0.769
+Naive Bayes,ROC-AUC,2: next year (2017),0.7468334860733588,0.7409694631390304,0.752271856921675
+Naive Bayes,F1,1: random split,0.567741935483871,0.556,0.579
+Naive Bayes,F1,2: next year (2017),0.5859310572323932,0.5786105899770321,0.593841187423845
+Naive Bayes,accuracy at 0.5,1: random split,0.7286328460877042,,
+Naive Bayes,accuracy at 0.5,2: next year (2017),0.6951820940819423,,
+Decision Tree,ROC-AUC,1: random split,0.8111451640525433,0.804,0.818
+Decision Tree,ROC-AUC,2: next year (2017),0.7627542134945349,0.7570924354091915,0.7683630971029566
+Decision Tree,F1,1: random split,0.6026101427695542,0.592,0.613
+Decision Tree,F1,2: next year (2017),0.5666565133516093,0.5579793559105636,0.5758854441168353
+Decision Tree,accuracy at 0.5,1: random split,0.8022929206076239,,
+Decision Tree,accuracy at 0.5,2: next year (2017),0.7479767324228629,,
+Logistic Regression,ROC-AUC,1: random split,0.8116254054685565,0.804,0.819
+Logistic Regression,ROC-AUC,2: next year (2017),0.7841688562999372,0.7789507641258916,0.789490049186282
+Logistic Regression,F1,1: random split,0.6055566055566055,0.595,0.617
+Logistic Regression,F1,2: next year (2017),0.5865724381625441,0.5792785469792796,0.5952336295935268
+Logistic Regression,accuracy at 0.5,1: random split,0.8032674118658641,,
+Logistic Regression,accuracy at 0.5,2: next year (2017),0.7507903388973192,,
+Random Forest,ROC-AUC,1: random split,0.8425914180986628,0.836,0.849
+Random Forest,ROC-AUC,2: next year (2017),0.7761831365377044,0.7709088999024275,0.7817012925326556
+Random Forest,F1,1: random split,0.646613623132156,0.636,0.658
+Random Forest,F1,2: next year (2017),0.5825024287978728,0.57429753508282,0.5915536879931054
+Random Forest,accuracy at 0.5,1: random split,0.8152479220406993,,
+Random Forest,accuracy at 0.5,2: next year (2017),0.7488619119878603,,

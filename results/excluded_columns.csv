@@ -1,0 +1,11 @@
+column,why it is not a feature
+reservation_status,Direct leak: it is the outcome itself
+reservation_status_date,Direct leak: set when the outcome happens (removed in cleaning)
+assigned_room_type,Leak suspect: rooms are assigned at check-in
+booking_changes,Leak suspect: changes accumulate until check-in or cancellation
+required_car_parking_spaces,Leak suspect: 0% cancellations whenever it is above 0
+country,Leak suspect: real country recorded at check-in for agency bookings
+arrival_date_year,Time trend: would not carry over to future years
+arrival_date_week_number,Exact arrival date: lets models memorize specific weeks; hurt next-year prediction (Phase 5)
+arrival_date_day_of_month,"Exact arrival date: no booking-time rationale (IG 0.0002 bits, ranked last in Phase 3)"
+company,Replaced by the has_company flag (94% missing)

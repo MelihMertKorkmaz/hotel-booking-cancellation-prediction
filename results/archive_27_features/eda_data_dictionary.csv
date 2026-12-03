@@ -1,0 +1,33 @@
+column,type,role,unique values,example,description
+hotel,categorical (nominal),feature,2,Resort Hotel,Resort Hotel or City Hotel
+is_canceled,binary,TARGET,2,0,"1 = booking was canceled, 0 = not canceled"
+lead_time,numeric (count),feature,479,342,Days between entering the booking and the arrival date
+arrival_date_year,numeric (date part),time trend: excluded,3,2015,Year of arrival
+arrival_date_month,categorical (ordered),feature,12,July,Month of arrival
+arrival_date_week_number,numeric (date part),feature,53,27,Week number of arrival
+arrival_date_day_of_month,numeric (date part),feature,31,1,Day of month of arrival
+stays_in_weekend_nights,numeric (count),feature,17,0,Weekend nights (Sat/Sun) booked
+stays_in_week_nights,numeric (count),feature,35,0,Week nights (Mon-Fri) booked
+adults,numeric (count),feature,14,2,Number of adults
+children,numeric (count),feature,5,0.0,Number of children
+babies,numeric (count),feature,5,0,Number of babies
+meal,categorical (nominal),feature,5,BB,"Meal package: BB, HB, FB, SC/Undefined (no meal)"
+country,categorical (nominal),leak suspect: drop (Section 7),177,PRT,Country of origin (ISO 3166-1 alpha-3)
+market_segment,categorical (nominal),feature,8,Direct,"Market segment (TA = travel agents, TO = tour operators)"
+distribution_channel,categorical (nominal),feature,5,Direct,Booking distribution channel
+is_repeated_guest,binary,feature,2,0,1 = guest has stayed before
+previous_cancellations,numeric (count),feature,15,0,Earlier bookings this customer canceled
+previous_bookings_not_canceled,numeric (count),feature,73,0,Earlier bookings this customer did not cancel
+reserved_room_type,categorical (nominal),feature,10,C,Room type reserved (code)
+assigned_room_type,categorical (nominal),leak suspect: drop,12,C,Room type actually assigned (code)
+booking_changes,numeric (count),leak suspect: drop,21,3,Changes made from booking entry until check-in or cancellation
+deposit_type,categorical (nominal),feature,3,No Deposit,"No Deposit, Non Refund or Refundable"
+agent,ID (categorical),feature,333,304.0,ID of the travel agency that made the booking
+company,ID (categorical),feature (as has_company flag),352,110.0,ID of the company that made or pays for the booking
+days_in_waiting_list,numeric (count),feature,128,0,Days on the waiting list before confirmation
+customer_type,categorical (nominal),feature,4,Transient,"Contract, Group, Transient or Transient-Party"
+adr,numeric (continuous),feature,8879,0.0,Average daily rate (price per night)
+required_car_parking_spaces,numeric (count),leak suspect: drop,5,0,Car parking spaces requested
+total_of_special_requests,numeric (count),feature,6,0,Number of special requests (e.g. high floor)
+reservation_status,categorical (nominal),leak: drop,3,Check-Out,"Last status: Check-Out, Canceled or No-Show"
+reservation_status_date,date,leak: drop,926,2015-07-01,Date the last status was set

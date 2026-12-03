@@ -1,0 +1,57 @@
+Orange demo: expected Test and Score values (target class 1 = canceled; F1/Prec/Recall for class 1)
+Orange 3.41.0, Python 3.13.17
+
+Part 1. Main comparison: our settings, 25 features, test on test data  [69,778 train / 17,445 test rows, 29 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes                               0.759  0.721  0.560  0.495  0.646
+  Tree                                      0.810  0.803  0.565  0.718  0.466
+  Logistic Regression                       0.814  0.805  0.567  0.730  0.464
+  Random Forest                             0.842  0.815  0.601  0.741  0.505
+
+Part 2. What tuning bought: Orange defaults vs. our settings  [69,778 train / 17,445 test rows, 101 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes, default (4 bins)             0.757  0.720  0.558  0.494  0.641
+  Naive Bayes, ours (5 bins)                0.759  0.721  0.560  0.495  0.646
+  Tree, default stopping (min 2 per leaf)   0.663  0.758  0.532  0.570  0.499
+  Tree, ours (min 100 per leaf, depth 15)   0.810  0.803  0.565  0.718  0.466
+  Logistic Regression, default (no bins)    0.792  0.795  0.534  0.712  0.427
+  Logistic Regression, ours (10 bins)       0.814  0.805  0.567  0.730  0.464
+  Random Forest, default (10 trees)         0.806  0.793  0.561  0.673  0.480
+  Random Forest, ours (200 trees, 50 attr.)  0.842  0.815  0.601  0.741  0.505
+
+Rank, Info. gain, best 10: ['agent', 'lead_time', 'market_segment', 'distribution_channel', 'deposit_type', 'adr', 'customer_type', 'total_of_special_requests', 'previous_cancellations', 'previous_bookings_not_canceled']
+
+Part 3. Feature selection: Rank (Info. gain, best 10)  [69,778 train / 17,445 test rows, 26 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes                               0.781  0.747  0.588  0.533  0.656
+  Tree                                      0.810  0.801  0.557  0.720  0.455
+  Logistic Regression                       0.810  0.803  0.555  0.734  0.447
+  Random Forest                             0.821  0.800  0.587  0.682  0.515
+
+Part 4a. Leakage: + reservation_status  [69,778 train / 17,445 test rows, 7 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes                               1.000  0.999  0.999  1.000  0.997
+  Tree                                      1.000  1.000  1.000  1.000  1.000
+  Logistic Regression                       1.000  1.000  1.000  1.000  1.000
+  Random Forest                             1.000  1.000  1.000  1.000  1.000
+
+Part 4b. Leakage: + the four suspects  [69,778 train / 17,445 test rows, 33 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes                               0.811  0.757  0.609  0.546  0.690
+  Tree                                      0.880  0.828  0.661  0.724  0.608
+  Logistic Regression                       0.885  0.827  0.654  0.726  0.595
+  Random Forest                             0.914  0.851  0.702  0.778  0.640
+
+Part 5. Next year: train 2015-16, test 2017  [55,591 train / 31,632 test rows, 23 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes                               0.746  0.685  0.576  0.506  0.669
+  Tree                                      0.763  0.747  0.512  0.669  0.415
+  Logistic Regression                       0.786  0.750  0.494  0.702  0.381
+  Random Forest                             0.775  0.748  0.501  0.679  0.397
+
+Part 6. Calibrated Learner: no calibration, optimize F1  [69,778 train / 17,445 test rows, 34 s]
+  model                                       AUC     CA     F1   Prec Recall
+  Naive Bayes + F1 threshold                0.759  0.689  0.565  0.460  0.732
+  Tree + F1 threshold                       0.810  0.745  0.603  0.528  0.703
+  Logistic Regression + F1 threshold        0.814  0.777  0.609  0.589  0.631
+  Random Forest + F1 threshold              0.842  0.798  0.643  0.627  0.661

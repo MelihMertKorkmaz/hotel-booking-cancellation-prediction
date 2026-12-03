@@ -1,0 +1,7 @@
+comparison,metric,difference,95% CI,clear difference?
+2017: Naive Bayes − Random Forest,ROC-AUC,-0.029349650464345678,-0.034 to -0.025,yes
+2017: Naive Bayes − Random Forest,F1,0.0034286284345204088,-0.004 to +0.011,no (CI contains 0)
+2017: Decision Tree − Random Forest,ROC-AUC,-0.01342892304316956,-0.017 to -0.010,yes
+2017: Decision Tree − Random Forest,F1,-0.01584591544626357,-0.022 to -0.010,yes
+2017: Logistic Regression − Random Forest,ROC-AUC,0.007985719762232724,+0.004 to +0.011,yes
+2017: Logistic Regression − Random Forest,F1,0.004070009364671279,-0.002 to +0.011,no (CI contains 0)

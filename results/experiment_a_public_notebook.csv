@@ -1,0 +1,4 @@
+setup,bookings,features,Random Forest accuracy,baseline accuracy
+as published: status date kept,119210,26,0.9543662444425803,0.6280513379750021
+status date removed,119210,23,0.8699214271733355,0.6280513379750021
+"status date removed, exact duplicates removed first",87230,23,0.8156979632389468,0.7288012533914173

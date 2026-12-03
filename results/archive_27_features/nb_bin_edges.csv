@@ -1,0 +1,19 @@
+feature,bins,edges (learned from training data)
+lead_time,10,"1, 7, 17, 31, 49, 74, 106, 148, 204"
+arrival_date_week_number,10,"8, 13, 18, 23, 27, 31, 35, 40, 46"
+arrival_date_day_of_month,10,"4, 7, 10, 13, 16, 19, 22, 25, 28"
+stays_in_weekend_nights,4,"0, 1, 2"
+stays_in_week_nights,6,"1, 2, 3, 4, 5"
+adults,3,"1, 2"
+children,2,0
+babies,2,0
+is_repeated_guest,2,0
+previous_cancellations,2,0
+previous_bookings_not_canceled,2,0
+days_in_waiting_list,2,0
+adr,10,"48, 65.1, 77.78, 88.55, 98.6, 110.6, 126, 144, 175"
+total_of_special_requests,4,"0, 1, 2"
+total_nights,7,"1, 2, 3, 4, 5, 7"
+total_guests,4,"1, 2, 3"
+has_kids,2,0
+has_company,2,0

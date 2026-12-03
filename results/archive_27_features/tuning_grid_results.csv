@@ -1,0 +1,259 @@
+model,features,settings,cv_roc_auc,cv_std,train_roc_auc,rank
+Naive Bayes,all 27,"alpha=0.1, n_bins=5",0.7516962476096078,0.0036423264236605615,0.7528120986273394,1
+Naive Bayes,all 27,"alpha=0.1, n_bins=10",0.7490379939939051,0.003766567895209996,0.7504721042892142,7
+Naive Bayes,all 27,"alpha=0.1, n_bins=20",0.7491575232177384,0.0038287681204949766,0.7509998484542715,4
+Naive Bayes,all 27,"alpha=0.1, n_bins=30",0.7491422784615708,0.0038564676460408117,0.7513605764810913,5
+Naive Bayes,all 27,"alpha=1, n_bins=5",0.7516073315272248,0.0036360793577402428,0.7527008026515319,2
+Naive Bayes,all 27,"alpha=1, n_bins=10",0.7489270073178129,0.003760627995043067,0.7503437072632132,9
+Naive Bayes,all 27,"alpha=1, n_bins=20",0.7490456662226548,0.003824985725514526,0.7508709243542416,6
+Naive Bayes,all 27,"alpha=1, n_bins=30",0.749035615747325,0.0038518462367844435,0.751232716097004,8
+Naive Bayes,all 27,"alpha=10, n_bins=5",0.7507039720179234,0.003609866178382032,0.7517096188625537,3
+Naive Bayes,all 27,"alpha=10, n_bins=10",0.7478719588979212,0.0037224910748780405,0.7492057093110197,12
+Naive Bayes,all 27,"alpha=10, n_bins=20",0.7479834350599935,0.0037844924681659587,0.7497303557997234,11
+Naive Bayes,all 27,"alpha=10, n_bins=30",0.7479948831985815,0.0038030038469397225,0.7501053995389604,10
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=1",0.7622711331156541,0.0021123483445950747,0.7626323246930837,80
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=5",0.7622711331156541,0.0021123483445950747,0.7626323246930837,80
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=10",0.762218136742135,0.002026927144507533,0.7625991741575453,82
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=20",0.762097238695335,0.0020254758090241633,0.7624397850894489,83
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=50",0.7623090817179553,0.0019501200990001697,0.7629149926196942,79
+Decision Tree,all 27,"criterion=gini, max_depth=4, min_samples_leaf=100",0.761834868312897,0.0015693915878608837,0.7622645037969284,84
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=1",0.7873196383270983,0.000968584269514331,0.7905919502526801,60
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=5",0.787659984033872,0.0012089007500634633,0.7907654712038881,58
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=10",0.7875204177112634,0.0014359715974706269,0.7908247160373001,59
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=20",0.7870781766929401,0.001723488167573464,0.7903208901454379,61
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=50",0.7866444959882241,0.0014039120592774191,0.7902808187954609,63
+Decision Tree,all 27,"criterion=gini, max_depth=6, min_samples_leaf=100",0.784539751656421,0.0013437494602148603,0.7887062629969652,69
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=1",0.7975228213193636,0.0012826207543733634,0.8091626306787454,39
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=5",0.7980480897569451,0.001356603034327938,0.8089628737121515,35
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=10",0.7976228910820764,0.0015852601555533276,0.8088668647694259,37
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=20",0.7976109650453708,0.002253056636170089,0.8080289973249262,38
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=50",0.7957938932086343,0.002192833242189488,0.806503628144044,47
+Decision Tree,all 27,"criterion=gini, max_depth=8, min_samples_leaf=100",0.793756146148541,0.002540367343597506,0.803112971746236,51
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=1",0.8000721576187713,0.002101334013987771,0.8267470088196905,23
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=5",0.8021581063651244,0.0020886552288066594,0.8261484194279649,6
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=10",0.802023617732217,0.0018475743867755288,0.8253205754895478,8
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=20",0.8013998730057939,0.0027501142191790878,0.8229990065607176,11
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=50",0.8001508316453716,0.0025762991405540617,0.8186214817487535,21
+Decision Tree,all 27,"criterion=gini, max_depth=10, min_samples_leaf=100",0.7988251290884403,0.0026726370999548455,0.8130905511052529,32
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=1",0.7954827034474755,0.0023468265522700324,0.8464025340563438,48
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=5",0.7984363389005962,0.0011962987657887282,0.8444993927687177,33
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=10",0.7999934394714246,0.0015490949810626283,0.8414995862944871,24
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=20",0.8007361533454562,0.0025530420811568475,0.8363799919568977,15
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=50",0.8004082289613319,0.001976518411249518,0.8281136037690529,16
+Decision Tree,all 27,"criterion=gini, max_depth=12, min_samples_leaf=100",0.7998616257713784,0.0027284291593984854,0.8197426751588713,25
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=1",0.7791414412619612,0.0028673138536148036,0.8849477068166299,74
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=5",0.7881014150935808,0.0023085309917298628,0.8765841954088917,56
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=10",0.7934455385574946,0.0034476594815297124,0.8674770296525139,52
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=20",0.797390356001123,0.0035876284075311246,0.8556245000221775,41
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=50",0.8003439330651705,0.0033900278723384357,0.8396508331782926,17
+Decision Tree,all 27,"criterion=gini, max_depth=15, min_samples_leaf=100",0.801282105923311,0.0025177414906021696,0.8270545015213611,12
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=1",0.7280352957371862,0.005221178577714836,0.9524618458259211,94
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=5",0.7632463226298912,0.002830854508322918,0.9231857696703358,78
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=10",0.7793048140894221,0.0021817154780611144,0.9008624250835767,73
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=20",0.78998858492449,0.004840763881057497,0.8772748407111655,55
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=50",0.7982705586202887,0.0031182180283414068,0.8488011261078675,34
+Decision Tree,all 27,"criterion=gini, max_depth=20, min_samples_leaf=100",0.8014079146620094,0.002880246705661693,0.8305398684643068,10
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=1",0.6777979422965681,0.0024636397731791996,0.9999150727288539,96
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=5",0.7417012493876827,0.0037040963644673418,0.9569282391655222,93
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=10",0.7705567295387035,0.002842404417579288,0.9209375027031419,75
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=20",0.7867970657513124,0.004096703077345021,0.8859158838733722,62
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=50",0.7978093900691814,0.002888745596766611,0.850689960720592,36
+Decision Tree,all 27,"criterion=gini, max_depth=None, min_samples_leaf=100",0.8012160133568106,0.0028765921474771276,0.8310200671331598,13
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=1",0.7602284093849685,0.0021334290326137546,0.7619959835847061,87
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=5",0.7602284093849685,0.0021334290326137546,0.7619959835847061,87
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=10",0.760275346823895,0.0021287195813786824,0.7619899277226285,85
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=20",0.7602162014296698,0.002135328602051238,0.7619826270623336,89
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=50",0.7601779949706156,0.0022068136360911413,0.7619444864629278,90
+Decision Tree,all 27,"criterion=entropy, max_depth=4, min_samples_leaf=100",0.7602287729829784,0.0021035592487562518,0.7619327357495144,86
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=1",0.7855627042863488,0.00274716196306173,0.7904313585496531,64
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=5",0.7853432276580594,0.0027015820563164056,0.7903088194856688,67
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=10",0.7854655102667552,0.002520912775311015,0.7901818039532266,65
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=20",0.7849319110052477,0.0022396227384329326,0.7898609192082052,68
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=50",0.7840898236101568,0.002274844922532784,0.7889282187943729,70
+Decision Tree,all 27,"criterion=entropy, max_depth=6, min_samples_leaf=100",0.7833643365054261,0.0020943824640811586,0.7877611595725111,71
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=1",0.7964708275620577,0.0019744529610820467,0.80863002819233,44
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=5",0.796471070929961,0.0023523909913475342,0.8078963771247285,43
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=10",0.796843794164315,0.0022809754847878012,0.8073711195400259,42
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=20",0.7958917027690787,0.002211391684211888,0.806542006718759,46
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=50",0.7948716198611127,0.0023097871749651186,0.8040566798049449,49
+Decision Tree,all 27,"criterion=entropy, max_depth=8, min_samples_leaf=100",0.7939084167533423,0.002796063094023485,0.8016696856308062,50
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=1",0.7990045993867323,0.0016796808684522268,0.8262079610554561,31
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=5",0.799821656398807,0.001853865426803854,0.8240345960581303,26
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=10",0.8001464087751392,0.0015691884935628267,0.8223268544150262,22
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=20",0.7995489028243348,0.001899351022500947,0.820024474402157,28
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=50",0.8003418206141821,0.0018548105018604793,0.8154642194414515,18
+Decision Tree,all 27,"criterion=entropy, max_depth=10, min_samples_leaf=100",0.7997633279911195,0.002922886739468499,0.8119581307051897,27
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=1",0.7974026869266475,0.0010998173579334278,0.8448126959241746,40
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=5",0.7990054403969039,0.0015193459180200663,0.840364920131772,30
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=10",0.800329560903607,0.000756897324767216,0.8369338172541589,19
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=20",0.8002961838846755,0.0025865899736572354,0.8324140559757757,20
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=50",0.8031045976777772,0.002593433340956539,0.8257486552523072,5
+Decision Tree,all 27,"criterion=entropy, max_depth=12, min_samples_leaf=100",0.802049992790564,0.003259403381679145,0.8196584479221869,7
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=1",0.7880345310964447,0.0019448052479472532,0.8796623773547235,57
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=5",0.7931057353494293,0.0012760996411332961,0.8690061771577937,53
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=10",0.7962556199900057,0.0015496131286135068,0.8605073710287569,45
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=20",0.7991528357269214,0.0025816456852848133,0.8507760251443942,29
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=50",0.8033387359148485,0.0028488078290548886,0.8380206657175678,4
+Decision Tree,all 27,"criterion=entropy, max_depth=15, min_samples_leaf=100",0.8038221397262216,0.002894309598693543,0.8277043816281395,1
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=1",0.7487953825780813,0.004812884198042186,0.9394691071957956,91
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=5",0.7687839803311289,0.004757913995354868,0.915336847269321,76
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=10",0.7818713158687407,0.004038557656077554,0.896328676260002,72
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=20",0.7910879176024898,0.005070477158141379,0.8757729047473045,54
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=50",0.8014600114372096,0.004347786010995751,0.8494792197948836,9
+Decision Tree,all 27,"criterion=entropy, max_depth=20, min_samples_leaf=100",0.8034287431384678,0.003758319533524504,0.8328670596857839,3
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=1",0.6824948639453561,0.0038639564420592655,0.9999150727288539,95
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=5",0.7417033899202016,0.005239011824447298,0.9626283031758837,92
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=10",0.7678792250273198,0.003850155651215112,0.9247183863624701,77
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=20",0.7854079095812597,0.0039816320998583435,0.889223693496995,66
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=50",0.8010009317893582,0.00441767665078525,0.8522887958569267,14
+Decision Tree,all 27,"criterion=entropy, max_depth=None, min_samples_leaf=100",0.8034339578535711,0.003689836142558656,0.8335963350834955,2
+Logistic Regression,all 27,"C=0.001, numbers=scaled",0.7690021194112131,0.003812956049389897,0.7698149434503849,12
+Logistic Regression,all 27,"C=0.001, numbers=binned",0.7806804798800924,0.002599770040196059,0.7820372494844151,11
+Logistic Regression,all 27,"C=0.01, numbers=scaled",0.781474016485126,0.003399274917641116,0.7827845090779671,10
+Logistic Regression,all 27,"C=0.01, numbers=binned",0.8019732337427061,0.0022257557660218833,0.8039160250992131,5
+Logistic Regression,all 27,"C=0.1, numbers=scaled",0.7848310999739115,0.0036006435361287245,0.786669989043704,9
+Logistic Regression,all 27,"C=0.1, numbers=binned",0.8068588167938661,0.0022994173586908524,0.8093538657223341,4
+Logistic Regression,all 27,"C=1, numbers=scaled",0.7855716613568946,0.0037494474956943254,0.7876741782353369,8
+Logistic Regression,all 27,"C=1, numbers=binned",0.8074963485846121,0.0025479795467830404,0.8102664548448596,3
+Logistic Regression,all 27,"C=10, numbers=scaled",0.7859560208576593,0.004007722450108777,0.788187850816529,7
+Logistic Regression,all 27,"C=10, numbers=binned",0.8075153300584672,0.0025783821234951765,0.810347838771626,2
+Logistic Regression,all 27,"C=100, numbers=scaled",0.7860360389214801,0.00405198811018966,0.7882604620618399,6
+Logistic Regression,all 27,"C=100, numbers=binned",0.807529540507414,0.002572511826593192,0.810355686226304,1
+Random Forest,all 27,"max_features=sqrt, min_samples_leaf=1",0.826047510310195,0.001562767763626531,0.9996720109233671,8
+Random Forest,all 27,"max_features=sqrt, min_samples_leaf=3",0.8337692616336241,0.001707390436191559,0.9463647142940113,5
+Random Forest,all 27,"max_features=sqrt, min_samples_leaf=10",0.8259793548776043,0.0017198422853405345,0.8775908876380342,9
+Random Forest,all 27,"max_features=0.2, min_samples_leaf=1",0.8307320312301261,0.0021260444285575637,0.9996664754807153,6
+Random Forest,all 27,"max_features=0.2, min_samples_leaf=3",0.8370120655636061,0.0021853003790572646,0.9748289773425949,1
+Random Forest,all 27,"max_features=0.2, min_samples_leaf=10",0.8337726345924338,0.0025415745326268944,0.9098043374918765,4
+Random Forest,all 27,"max_features=0.4, min_samples_leaf=1",0.8301633062823772,0.0024241699080089904,0.9996590857944809,7
+Random Forest,all 27,"max_features=0.4, min_samples_leaf=3",0.8359057672463482,0.0023797223157973188,0.9867053850736204,2
+Random Forest,all 27,"max_features=0.4, min_samples_leaf=10",0.834619515783307,0.0027919980682483596,0.9256198992734941,3
+Naive Bayes,selected 9,"alpha=0.1, n_bins=5",0.7707486107843255,0.0031663859701612403,0.7715749652541491,10
+Naive Bayes,selected 9,"alpha=0.1, n_bins=10",0.772893276456849,0.003562605022044358,0.7739079956507859,7
+Naive Bayes,selected 9,"alpha=0.1, n_bins=20",0.7734973078998356,0.0034620414800154106,0.7748250798173961,1
+Naive Bayes,selected 9,"alpha=0.1, n_bins=30",0.7733141015494478,0.0034836935677261417,0.7748616348438315,3
+Naive Bayes,selected 9,"alpha=1, n_bins=5",0.7707375223969896,0.0031427872189464237,0.7715387065365393,11
+Naive Bayes,selected 9,"alpha=1, n_bins=10",0.7728718344188871,0.003549057969100108,0.7738717805035268,8
+Naive Bayes,selected 9,"alpha=1, n_bins=20",0.7734752579883968,0.003442945079053294,0.7747889727973073,2
+Naive Bayes,selected 9,"alpha=1, n_bins=30",0.7732971639874038,0.0034660392371154377,0.7748270366394527,4
+Naive Bayes,selected 9,"alpha=10, n_bins=5",0.7705416587982077,0.003025338813167071,0.7712618455356874,12
+Naive Bayes,selected 9,"alpha=10, n_bins=10",0.7726484430093958,0.003413327070776334,0.7735458238644153,9
+Naive Bayes,selected 9,"alpha=10, n_bins=20",0.773217260439522,0.0033019960097622177,0.7744509547538957,5
+Naive Bayes,selected 9,"alpha=10, n_bins=30",0.7731036633782071,0.003323461387286507,0.7745298247234355,6
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=1",0.7620867723707091,0.00198327385203717,0.7625910521661154,80
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=5",0.7620867723707091,0.00198327385203717,0.7625910521661154,80
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=10",0.7620745698882758,0.001889342753742512,0.7625600842696022,82
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=20",0.7619536718414757,0.0018785154256756535,0.7624006952015057,83
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=50",0.7621075475998399,0.0019862012100304543,0.7628327714605494,79
+Decision Tree,selected 9,"criterion=gini, max_depth=4, min_samples_leaf=100",0.7617333257588607,0.0015131315452256255,0.7621827490699898,84
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=1",0.7873692842325033,0.0010700674744530494,0.7904872273240183,58
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=5",0.7873660545595443,0.0008980097528006718,0.7903593616782123,59
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=10",0.7873528085923673,0.001694390847531724,0.7906191868404523,60
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=20",0.7870004508340773,0.0021630254773166114,0.7902273320634671,61
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=50",0.786710726824173,0.0011450033460399466,0.7898836006901208,62
+Decision Tree,selected 9,"criterion=gini, max_depth=6, min_samples_leaf=100",0.7852849720974617,0.0012246508478286286,0.7885857224789821,69
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=1",0.7972268796785259,0.0014631035117995367,0.8079510965987892,39
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=5",0.7979695860313052,0.001436021729620199,0.8075917171717645,33
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=10",0.7974994940210223,0.001546376568045624,0.8075426603863927,34
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=20",0.7974673261206101,0.0018134656691795475,0.8065573033046451,36
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=50",0.7954312873646902,0.0017158546085232508,0.8047620846199652,46
+Decision Tree,selected 9,"criterion=gini, max_depth=8, min_samples_leaf=100",0.794067405720405,0.0020419323965871197,0.801860866550331,50
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=1",0.8011392916591648,0.0016855846755768093,0.8236953333111309,6
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=5",0.8024266021984164,0.0021813865151314457,0.8225872029683791,1
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=10",0.8015979805417427,0.0029579002008451112,0.8216421827870448,2
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=20",0.8011909731300098,0.0031799054055591555,0.8193040735445998,5
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=50",0.7995030253718637,0.002778416994356579,0.8142510873433318,24
+Decision Tree,selected 9,"criterion=gini, max_depth=10, min_samples_leaf=100",0.7981921698750944,0.0030792178015175984,0.8097736950221975,31
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=1",0.7974811561179367,0.00210430102415869,0.8401834311332891,35
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=5",0.8001028549786723,0.0016181523911158676,0.8367246401150451,14
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=10",0.7995278336048035,0.002543223851913843,0.8339980237227692,23
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=20",0.800015536822184,0.0031337655772387956,0.8289934139910067,16
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=50",0.8009407212287261,0.0028191515678518595,0.8207600797591249,7
+Decision Tree,selected 9,"criterion=gini, max_depth=12, min_samples_leaf=100",0.7996806741463718,0.0027249830315937726,0.8147015541709228,21
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=1",0.7820557429724305,0.002735236281619507,0.870962134073995,73
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=5",0.7888039818036614,0.0028755360536825655,0.8601767277968086,56
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=10",0.7922315069993264,0.0036832260369272477,0.8523066565682109,53
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=20",0.7953999498095674,0.003883287093932269,0.8422905119631888,47
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=50",0.7999094685650191,0.0031919419513278305,0.8284474261698185,17
+Decision Tree,selected 9,"criterion=gini, max_depth=15, min_samples_leaf=100",0.7997993423085002,0.0030779982902731113,0.819360550298631,18
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=1",0.7393125730334288,0.003764124775988948,0.9298977386890984,94
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=5",0.7707777823281096,0.004065028871312045,0.8968768282664152,77
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=10",0.7816335851154406,0.005906047037152904,0.8777321757105815,74
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=20",0.7907063686309439,0.004656372534197198,0.858543289273339,54
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=50",0.7987882535109507,0.003459531637417066,0.8345621964213235,30
+Decision Tree,selected 9,"criterion=gini, max_depth=20, min_samples_leaf=100",0.7991499237040329,0.0035583405948403767,0.8216535097927806,26
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=1",0.6705893609060276,0.0016992124133451778,0.9984798053253089,96
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=5",0.7481266236031183,0.0044389837052606455,0.9337644081862961,92
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=10",0.7714292297529529,0.006134463133662031,0.8979530531242335,76
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=20",0.7874631378000301,0.003695525552278076,0.8675273981561891,57
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=50",0.7981508053669037,0.003641319658226805,0.8372130467323962,32
+Decision Tree,selected 9,"criterion=gini, max_depth=None, min_samples_leaf=100",0.799095082000268,0.003581364449110604,0.8220471226184285,28
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=1",0.7606388393926915,0.0016691456966950254,0.7622414174172422,85
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=5",0.7606388393926915,0.0016691456966950254,0.7622414174172422,85
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=10",0.7606388393926915,0.0016691456966950254,0.7622414174172422,85
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=20",0.7606388393926915,0.0016691456966950254,0.7622414174172422,85
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=50",0.7606388393926915,0.0016691456966950254,0.7622414174172422,85
+Decision Tree,selected 9,"criterion=entropy, max_depth=4, min_samples_leaf=100",0.7604374961190581,0.0015866055045477049,0.7621302601021291,90
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=1",0.7861853259908378,0.0017399039233364066,0.7904526351414628,64
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=5",0.7858924845201493,0.0016845076919509475,0.7901931549942172,65
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=10",0.7856081826841492,0.0016766993346319428,0.7899458097029298,66
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=20",0.7852909257191093,0.0015697110717376212,0.7897123209909861,68
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=50",0.7841510002330871,0.0015017291536320312,0.7884202775392255,70
+Decision Tree,selected 9,"criterion=entropy, max_depth=6, min_samples_leaf=100",0.7834068979839167,0.0017024106133156577,0.787389955703449,71
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=1",0.7959910235488745,0.0015687793731400139,0.8069455442649243,44
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=5",0.7961778023921102,0.0016643602832077681,0.8062574306331978,41
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=10",0.7960089603100264,0.0016122740450574583,0.8055111070570451,43
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=20",0.7953886561364902,0.0020736154249494975,0.8048367348962726,48
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=50",0.794189235152382,0.0020360787380888255,0.8023113831990875,49
+Decision Tree,selected 9,"criterion=entropy, max_depth=8, min_samples_leaf=100",0.7933629293844664,0.002710164036240461,0.8004449634518258,51
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=1",0.7995816982140729,0.0027080796101706063,0.8223604573218909,22
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=5",0.8000205059366696,0.00239091695115419,0.8205856152774528,15
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=10",0.800338199084058,0.002393752439394508,0.8190136330046904,13
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=20",0.7997734275526566,0.003721480155747019,0.8170625793211173,19
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=50",0.7991185190729622,0.00228837847071685,0.8124716062918989,27
+Decision Tree,selected 9,"criterion=entropy, max_depth=10, min_samples_leaf=100",0.7988389486963714,0.002870688076329157,0.8093556201463808,29
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=1",0.7974379840278608,0.0038576018942359813,0.8380979377528917,37
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=5",0.7996948097527945,0.003548129910266886,0.8341239699992752,20
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=10",0.8005043937142371,0.003241538275206508,0.8305702539931273,12
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=20",0.8008861954839059,0.0035128838849133527,0.82688786946786,8
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=50",0.8008472979524253,0.0033636125189332247,0.8202567088705793,11
+Decision Tree,selected 9,"criterion=entropy, max_depth=12, min_samples_leaf=100",0.8014949400419809,0.0027127706937403575,0.8151948349714988,3
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=1",0.7864343693071475,0.0025593313268857925,0.8660118247594422,63
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=5",0.7931764181398856,0.0033489618252958105,0.8554848809029414,52
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=10",0.7956757006495725,0.0032806272071072293,0.8479846312979008,45
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=20",0.7972481742058394,0.003885472616897691,0.8407210357650762,38
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=50",0.7992925568066138,0.003141346177478928,0.8288824363549164,25
+Decision Tree,selected 9,"criterion=entropy, max_depth=15, min_samples_leaf=100",0.8013332015823925,0.002678195878127397,0.8206894369264977,4
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=1",0.7578282693221092,0.0022166907471936653,0.9158724995162073,91
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=5",0.7742350453331823,0.003169268914682518,0.8898097527354881,75
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=10",0.7834067499772587,0.003162500620348299,0.8741088297095102,72
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=20",0.7901379410089264,0.0032384660206247764,0.8576771864215992,55
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=50",0.7968673151799734,0.0035098724869759455,0.83577127908942,40
+Decision Tree,selected 9,"criterion=entropy, max_depth=20, min_samples_leaf=100",0.800869945323145,0.002963563439404323,0.8233838544612514,10
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=1",0.6730654959464145,0.0041866502060292216,0.9984798053253089,95
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=5",0.745254038598666,0.0032948821174757126,0.9363194520739349,93
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=10",0.7703103594326264,0.0035240651520407093,0.8998673413701607,78
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=20",0.7853535882916998,0.0031388830717391965,0.8691210717927158,67
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=50",0.796124597243353,0.0038175171042716997,0.8387780842461255,42
+Decision Tree,selected 9,"criterion=entropy, max_depth=None, min_samples_leaf=100",0.8008720812809786,0.002958235916301155,0.8242410486103718,9
+Logistic Regression,selected 9,"C=0.001, numbers=scaled",0.7603825516413818,0.004235344056389341,0.7606601145267721,12
+Logistic Regression,selected 9,"C=0.001, numbers=binned",0.7789818285846316,0.002107725018677855,0.7795612420090425,6
+Logistic Regression,selected 9,"C=0.01, numbers=scaled",0.7693052588299513,0.003789816892475484,0.7699463805096226,11
+Logistic Regression,selected 9,"C=0.01, numbers=binned",0.7959462524403416,0.0022144280607325393,0.7967872258041353,5
+Logistic Regression,selected 9,"C=0.1, numbers=scaled",0.7716918961031279,0.0038565921593280467,0.7728833097729272,10
+Logistic Regression,selected 9,"C=0.1, numbers=binned",0.7991782343731212,0.0026555059547687413,0.8004180347855299,4
+Logistic Regression,selected 9,"C=1, numbers=scaled",0.7719764845859014,0.0040784239300092825,0.7734704542413839,9
+Logistic Regression,selected 9,"C=1, numbers=binned",0.7996232553275802,0.0029563876298401145,0.8010628892549221,3
+Logistic Regression,selected 9,"C=10, numbers=scaled",0.772005509107674,0.004124795500811836,0.7735375269264012,8
+Logistic Regression,selected 9,"C=10, numbers=binned",0.7996294888924949,0.0030690719079536125,0.8011417666743672,1
+Logistic Regression,selected 9,"C=100, numbers=scaled",0.7720077600379096,0.004145902064295393,0.773551316700804,7
+Logistic Regression,selected 9,"C=100, numbers=binned",0.7996284921660634,0.0030414454560511563,0.8011521353289895,2
+Random Forest,selected 9,"max_features=sqrt, min_samples_leaf=1",0.7895080391620904,0.0024798302514542534,0.9964471468620708,9
+Random Forest,selected 9,"max_features=sqrt, min_samples_leaf=3",0.8200667973113713,0.0019154139966430915,0.9076182529113617,3
+Random Forest,selected 9,"max_features=sqrt, min_samples_leaf=10",0.8121482725844331,0.001880536839799762,0.8373100296539373,6
+Random Forest,selected 9,"max_features=0.2, min_samples_leaf=1",0.7896751404104683,0.0028330974106385563,0.9964522300692767,7
+Random Forest,selected 9,"max_features=0.2, min_samples_leaf=3",0.821147883815264,0.001909290165946202,0.9187512342982644,1
+Random Forest,selected 9,"max_features=0.2, min_samples_leaf=10",0.8173575710818847,0.0017256492721089691,0.8511164435720577,5
+Random Forest,selected 9,"max_features=0.4, min_samples_leaf=1",0.7896158888285777,0.0022939783315954008,0.9964483263857771,8
+Random Forest,selected 9,"max_features=0.4, min_samples_leaf=3",0.8188772350451851,0.002143263378297352,0.9383591640075535,4
+Random Forest,selected 9,"max_features=0.4, min_samples_leaf=10",0.8204591076234772,0.002113015383076604,0.8746330786908441,2

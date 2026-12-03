@@ -1,0 +1,21 @@
+comparison,metric,difference,95% CI,clear difference?
+Naive Bayes: selected 9 − all 27,F1,0.02438074178686378,+0.019 to +0.030,yes
+Naive Bayes: selected 9 − all 27,ROC-AUC,0.02110390241514204,+0.018 to +0.025,yes
+Decision Tree: selected 9 − all 27,F1,0.0009441025593517338,-0.007 to +0.009,no (CI contains 0)
+Decision Tree: selected 9 − all 27,ROC-AUC,7.83393552473699e-05,-0.004 to +0.004,no (CI contains 0)
+Logistic Regression: selected 9 − all 27,F1,-0.013877515503836979,-0.020 to -0.008,yes
+Logistic Regression: selected 9 − all 27,ROC-AUC,-0.008230368409618216,-0.010 to -0.006,yes
+Random Forest: selected 9 − all 27,F1,-0.024631089473705514,-0.032 to -0.017,yes
+Random Forest: selected 9 − all 27,ROC-AUC,-0.0163657922552648,-0.020 to -0.013,yes
+all 27: Naive Bayes − Random Forest,F1,-0.08570447703434947,-0.096 to -0.076,yes
+all 27: Naive Bayes − Random Forest,ROC-AUC,-0.0880532952740194,-0.094 to -0.082,yes
+all 27: Decision Tree − Random Forest,F1,-0.0415726276428422,-0.049 to -0.034,yes
+all 27: Decision Tree − Random Forest,ROC-AUC,-0.03498177973704608,-0.039 to -0.031,yes
+all 27: Logistic Regression − Random Forest,F1,-0.03950246401009916,-0.048 to -0.030,yes
+all 27: Logistic Regression − Random Forest,ROC-AUC,-0.03307241959833729,-0.038 to -0.029,yes
+selected 9: Naive Bayes − Random Forest,F1,-0.036692645773780175,-0.045 to -0.029,yes
+selected 9: Naive Bayes − Random Forest,ROC-AUC,-0.050583600603612555,-0.056 to -0.046,yes
+selected 9: Decision Tree − Random Forest,F1,-0.01599743560978495,-0.023 to -0.009,yes
+selected 9: Decision Tree − Random Forest,ROC-AUC,-0.018537648126533912,-0.022 to -0.015,yes
+selected 9: Logistic Regression − Random Forest,F1,-0.028748890040230624,-0.036 to -0.021,yes
+selected 9: Logistic Regression − Random Forest,ROC-AUC,-0.024936995752690705,-0.029 to -0.020,yes

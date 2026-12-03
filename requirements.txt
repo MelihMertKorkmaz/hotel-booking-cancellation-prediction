@@ -1,0 +1,11 @@
+# Core analysis stack. Versions are pinned so every teammate gets the same results.
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Notebooks
+jupyter
+ipykernel

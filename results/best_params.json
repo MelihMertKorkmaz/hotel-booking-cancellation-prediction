@@ -1,0 +1,40 @@
+{
+  "all 25": {
+    "Naive Bayes": {
+      "alpha": 0.1,
+      "n_bins": 5
+    },
+    "Decision Tree": {
+      "criterion": "entropy",
+      "max_depth": 15,
+      "min_samples_leaf": 100
+    },
+    "Logistic Regression": {
+      "C": 10,
+      "numbers": "binned"
+    },
+    "Random Forest": {
+      "max_features": 0.2,
+      "min_samples_leaf": 3
+    }
+  },
+  "selected 10": {
+    "Naive Bayes": {
+      "alpha": 0.1,
+      "n_bins": 20
+    },
+    "Decision Tree": {
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 5
+    },
+    "Logistic Regression": {
+      "C": 100,
+      "numbers": "binned"
+    },
+    "Random Forest": {
+      "max_features": 0.2,
+      "min_samples_leaf": 3
+    }
+  }
+}

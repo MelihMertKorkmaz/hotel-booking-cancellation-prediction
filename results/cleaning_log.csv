@@ -1,0 +1,6 @@
+step,rows before,removed,rows after
+Raw data,119390,0,119390
+Remove exact duplicate rows,119390,31994,87396
+Remove bookings with zero guests,87396,166,87230
+"Remove impossible prices (adr < 0 or adr > 5,000)",87230,2,87228
+Remove 'Undefined' market segment or distribution channel,87228,5,87223

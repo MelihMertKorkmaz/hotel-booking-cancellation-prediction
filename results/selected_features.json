@@ -1,0 +1,17 @@
+{
+  "k": 10,
+  "features": [
+    "agent",
+    "lead_time",
+    "market_segment",
+    "deposit_type",
+    "total_of_special_requests",
+    "customer_type",
+    "adr",
+    "distribution_channel",
+    "previous_cancellations",
+    "previous_bookings_not_canceled"
+  ],
+  "rule": "smallest k with mean 5-fold CV ROC-AUC (4 models) >= 99% of the best",
+  "ranking": "mean of Information Gain, Chi-square (Cramer's V) and permutation importance ranks"
+}

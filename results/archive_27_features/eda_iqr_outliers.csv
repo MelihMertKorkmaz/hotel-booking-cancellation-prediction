@@ -1,0 +1,14 @@
+,Q1,Q3,IQR,lower fence,upper fence,max,outliers,% outliers,IQR rule usable?
+lead_time,11.0,125.0,114.0,-160.0,296.0,737.0,2396.0,2.7,Yes
+adr,72.0,134.0,62.0,-21.0,227.0,5400.0,2490.0,2.8,Yes
+stays_in_weekend_nights,0.0,2.0,2.0,-3.0,5.0,19.0,220.0,0.3,Yes
+stays_in_week_nights,1.0,4.0,3.0,-3.5,8.5,50.0,1531.0,1.8,Yes
+adults,2.0,2.0,0.0,2.0,2.0,55.0,22899.0,26.2,No: IQR = 0
+children,0.0,0.0,0.0,0.0,0.0,10.0,8364.0,9.6,No: IQR = 0
+babies,0.0,0.0,0.0,0.0,0.0,10.0,914.0,1.0,No: IQR = 0
+previous_cancellations,0.0,0.0,0.0,0.0,0.0,26.0,1685.0,1.9,No: IQR = 0
+previous_bookings_not_canceled,0.0,0.0,0.0,0.0,0.0,72.0,3545.0,4.1,No: IQR = 0
+booking_changes,0.0,0.0,0.0,0.0,0.0,21.0,15902.0,18.2,No: IQR = 0
+days_in_waiting_list,0.0,0.0,0.0,0.0,0.0,391.0,860.0,1.0,No: IQR = 0
+required_car_parking_spaces,0.0,0.0,0.0,0.0,0.0,8.0,7313.0,8.4,No: IQR = 0
+total_of_special_requests,0.0,1.0,1.0,-1.5,2.5,5.0,2673.0,3.1,Yes

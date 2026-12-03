@@ -1,0 +1,8 @@
+,rows (raw),rows (deduplicated),cancel rate,planned action
+Zero guests (adults + children + babies = 0),180,166,9.6%,remove: impossible
+Negative price (adr < 0),1,1,0.0%,remove: data error
+"Extreme price (adr > 1,000)",1,1,100.0%,"remove: data error (5,400)"
+Undefined market_segment or distribution_channel,5,5,80.0%,remove: unknown and too few to learn from
+Price of zero (adr = 0),1959,1778,10.4%,keep: mostly 'Complementary' (free) stays
+Zero nights,715,651,4.5%,keep: plausible day-use bookings
+More than 10 adults on one booking,12,12,100.0%,keep: rare group placeholders
